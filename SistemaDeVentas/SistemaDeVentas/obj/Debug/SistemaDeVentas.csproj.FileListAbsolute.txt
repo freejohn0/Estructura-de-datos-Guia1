@@ -1,0 +1,7 @@
+C:\Users\ZEROfail\Desktop\ejemplosModulo4\SistemaDeVentas\SistemaDeVentas\bin\Debug\SistemaDeVentas.exe.config
+C:\Users\ZEROfail\Desktop\ejemplosModulo4\SistemaDeVentas\SistemaDeVentas\bin\Debug\SistemaDeVentas.exe
+C:\Users\ZEROfail\Desktop\ejemplosModulo4\SistemaDeVentas\SistemaDeVentas\bin\Debug\SistemaDeVentas.pdb
+C:\Users\ZEROfail\Desktop\ejemplosModulo4\SistemaDeVentas\SistemaDeVentas\obj\Debug\SistemaDeVentas.csproj.AssemblyReference.cache
+C:\Users\ZEROfail\Desktop\ejemplosModulo4\SistemaDeVentas\SistemaDeVentas\obj\Debug\SistemaDeVentas.csproj.CoreCompileInputs.cache
+C:\Users\ZEROfail\Desktop\ejemplosModulo4\SistemaDeVentas\SistemaDeVentas\obj\Debug\SistemaDeVentas.exe
+C:\Users\ZEROfail\Desktop\ejemplosModulo4\SistemaDeVentas\SistemaDeVentas\obj\Debug\SistemaDeVentas.pdb

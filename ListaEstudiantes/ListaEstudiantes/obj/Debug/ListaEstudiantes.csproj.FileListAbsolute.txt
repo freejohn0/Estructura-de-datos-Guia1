@@ -1,0 +1,11 @@
+C:\Users\ZEROfail\Desktop\ejemplosModulo4\EjemplosListas\ListaEstudiantes\ListaEstudiantes\obj\Debug\ListaEstudiantes.csproj.AssemblyReference.cache
+C:\Users\ZEROfail\Desktop\ejemplosModulo4\EjemplosListas\ListaEstudiantes\ListaEstudiantes\obj\Debug\ListaEstudiantes.Form1.resources
+C:\Users\ZEROfail\Desktop\ejemplosModulo4\EjemplosListas\ListaEstudiantes\ListaEstudiantes\obj\Debug\ListaEstudiantes.Properties.Resources.resources
+C:\Users\ZEROfail\Desktop\ejemplosModulo4\EjemplosListas\ListaEstudiantes\ListaEstudiantes\obj\Debug\ListaEstudiantes.csproj.GenerateResource.cache
+C:\Users\ZEROfail\Desktop\ejemplosModulo4\EjemplosListas\ListaEstudiantes\ListaEstudiantes\obj\Debug\ListaEstudiantes.csproj.CoreCompileInputs.cache
+C:\Users\ZEROfail\Desktop\ejemplosModulo4\EjemplosListas\ListaEstudiantes\ListaEstudiantes\bin\Debug\ListaEstudiantes.exe.config
+C:\Users\ZEROfail\Desktop\ejemplosModulo4\EjemplosListas\ListaEstudiantes\ListaEstudiantes\bin\Debug\ListaEstudiantes.exe
+C:\Users\ZEROfail\Desktop\ejemplosModulo4\EjemplosListas\ListaEstudiantes\ListaEstudiantes\bin\Debug\ListaEstudiantes.pdb
+C:\Users\ZEROfail\Desktop\ejemplosModulo4\EjemplosListas\ListaEstudiantes\ListaEstudiantes\obj\Debug\ListaEstudiantes.exe
+C:\Users\ZEROfail\Desktop\ejemplosModulo4\EjemplosListas\ListaEstudiantes\ListaEstudiantes\obj\Debug\ListaEstudiantes.pdb
+C:\Users\ZEROfail\Desktop\ejemplosModulo4\EjemplosListas\ListaEstudiantes\ListaEstudiantes\obj\Debug\ListaEstudiantes.exe.config
